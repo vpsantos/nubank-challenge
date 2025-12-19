@@ -1,0 +1,19 @@
+{
+  "name": "capital-gains",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A command-line application to calculate capital gains tax on stock transactions, developed during the Nubank hiring process.",
+  "bin": {
+    "capital-gains": "./bin/index.js"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
